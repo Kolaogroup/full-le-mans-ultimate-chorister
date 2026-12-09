@@ -199,7 +199,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Le Mans Ultimate · Updated 2026-12-08 · Shared under the MIT License*
+*Le Mans Ultimate · Updated 2026-12-09 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*
